@@ -19,3 +19,4 @@ When a waste container is full or needs disposal, the system should trigger the 
 The appropriate waste collector in the chain should handle the disposal based on the type and capacity of the waste container.
 
 Validation: Ensure that waste containers are correctly identified and disposed of by the appropriate waste collector in the chain.
+<img width="5650" height="2616" alt="Chain Of Responsibility Pattern UML" src="https://github.com/user-attachments/assets/40c944cb-f0cc-4c25-9550-6867378a7e9c" />
